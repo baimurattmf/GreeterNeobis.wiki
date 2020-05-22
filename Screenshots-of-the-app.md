@@ -1,0 +1,1 @@
+![](https://github.com/baimurattmf/GreeterNeobis/issues/3#issue-623149189)
